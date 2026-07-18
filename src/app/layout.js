@@ -13,28 +13,28 @@ export const metadata = {
 };
 
 
-export default function RootLayout({children}){
+export default function RootLayout({ children }) {
 
-return(
+  return (
 
-<html lang="en">
+    <html lang="en">
 
-<body>
-
-
-<Navbar />
+      <body>
 
 
-{children}
+        <Navbar />
+
+
+        {children}
 
 
 
-<Script
-id="meta-pixel"
-strategy="afterInteractive"
->
+        <Script
+          id="meta-pixel"
+          strategy="afterInteractive"
+        >
 
-{`
+          {`
 
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -51,26 +51,26 @@ fbq('track', 'PageView');
 
 `}
 
-</Script>
+        </Script>
 
 
-<noscript>
+        <noscript>
 
-<img
-height="1"
-width="1"
-style={{display:"none"}}
-src="https://www.facebook.com/tr?id=2591207618002316&ev=PageView&noscript=1"
-/>
+          <img
+            height="1"
+            width="1"
+            style={{ display: "none" }}
+            src="https://www.facebook.com/tr?id=2591207618002316&ev=PageView&noscript=1"
+          />
 
-</noscript>
+        </noscript>
 
 
 
-</body>
+      </body>
 
-</html>
+    </html>
 
-)
+  )
 
 }

@@ -27,7 +27,7 @@ const fetchCategories=async()=>{
 
 
 const res=await fetch(
-"http://localhost:5000/api/categories",
+"http://`${process.env.NEXT_PUBLIC_API_URL}/api/categories",
 {
 headers:{
 Authorization:`Bearer ${token}`
@@ -53,7 +53,7 @@ e.preventDefault();
 
 
 await fetch(
-"http://localhost:5000/api/categories",
+"http://`${process.env.NEXT_PUBLIC_API_URL}/api/categories",
 {
 
 method:"POST",
@@ -98,7 +98,7 @@ return;
 
 
 await fetch(
-`http://localhost:5000/api/categories/${id}`,
+`${process.env.NEXT_PUBLIC_API_URL}/api/categories/${id}`,
 {
 
 method:"DELETE",
@@ -135,7 +135,7 @@ const updateCategory=async()=>{
 
 
 await fetch(
-`http://localhost:5000/api/categories/${editId}`,
+`${process.env.NEXT_PUBLIC_API_URL}/api/categories/${editId}`,
 {
 
 method:"PUT",

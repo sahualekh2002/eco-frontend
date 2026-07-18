@@ -23,7 +23,7 @@ const fetchOrders=async()=>{
 
 const res=await fetch(
 
-"http://localhost:5000/api/orders",
+"http://`${process.env.NEXT_PUBLIC_API_URL}/api/orders",
 
 {
 
@@ -57,7 +57,7 @@ const updateOrder=async(id,order_status,payment_status)=>{
 
 await fetch(
 
-`http://localhost:5000/api/orders/${id}`,
+`${process.env.NEXT_PUBLIC_API_URL}/api/orders/${id}`,
 
 {
 
@@ -109,7 +109,7 @@ return;
 
 await fetch(
 
-`http://localhost:5000/api/orders/${id}`,
+`${process.env.NEXT_PUBLIC_API_URL}/api/orders/${id}`,
 
 {
 
@@ -395,7 +395,7 @@ Cancelled
 
 <a
 
-href={`http://localhost:5000/api/invoice/${order.id}`}
+href={`${process.env.NEXT_PUBLIC_API_URL}/api/invoice/${order.id}`}
 
 target="_blank"
 

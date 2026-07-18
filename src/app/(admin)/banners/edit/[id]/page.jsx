@@ -34,7 +34,7 @@ export default function EditBannerPage() {
     try{
 
       const res = await fetch(
-        `http://localhost:5000/api/banners/${id}`
+        `${process.env.NEXT_PUBLIC_API_URL}/api/banners/${id}`
       );
 
       const data = await res.json();
@@ -84,7 +84,7 @@ export default function EditBannerPage() {
     try{
 
       const res = await fetch(
-        `http://localhost:5000/api/banners/${id}`,
+        `${process.env.NEXT_PUBLIC_API_URL}/api/banners/${id}`,
         {
           method:"PUT",
           body:formData
@@ -139,7 +139,7 @@ return (
 <br/>
 
 <img
-src={`http://localhost:5000/uploads/${oldImage}`}
+src={`${process.env.NEXT_PUBLIC_API_URL}/uploads/${oldImage}`}
 style={{
 width:"200px",
 height:"100px",

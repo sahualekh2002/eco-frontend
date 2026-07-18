@@ -194,7 +194,7 @@ key={item.id}
 src={
 item.image
 ?
-`http://localhost:5000/uploads/${item.image}`
+`${process.env.NEXT_PUBLIC_API_URL}/uploads/${item.image}`
 :
 "/no-image.png"
 }

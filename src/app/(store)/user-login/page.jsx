@@ -28,7 +28,7 @@ e.preventDefault();
 
 
 const res=await fetch(
-"http://localhost:5000/api/customer/login",
+"http://`${process.env.NEXT_PUBLIC_API_URL}/api/customer/login",
 {
 
 method:"POST",

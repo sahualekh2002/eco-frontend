@@ -1,5 +1,4 @@
 "use client";
-import "bootstrap/dist/js/bootstrap.bundle.min.js";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 
@@ -12,7 +11,7 @@ export default function Home() {
 
   const fetchBanners = async () => {
     try {
-      const res = await fetch("http://localhost:5000/api/banners");
+      const res = await fetch("http://`${process.env.NEXT_PUBLIC_API_URL}/api/banners");
 
       if (!res.ok) {
         throw new Error("Failed to fetch banners");
@@ -60,7 +59,7 @@ export default function Home() {
                   className={`carousel-item ${index === 0 ? "active" : ""}`}
                 >
                   <img
-                    src={`http://localhost:5000/uploads/${banner.image}`}
+                    src={`${process.env.NEXT_PUBLIC_API_URL}/uploads/${banner.image}`}
                     className="d-block w-100 rounded"
                     alt={banner.title}
                     style={{

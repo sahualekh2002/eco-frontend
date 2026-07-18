@@ -92,7 +92,7 @@ try{
 
 const res = await fetch(
 
-"http://localhost:5000/api/orders",
+"http://`${process.env.NEXT_PUBLIC_API_URL}/api/orders",
 
 {
 
@@ -143,7 +143,7 @@ if(res.ok){
 
 await fetch(
 
-`http://localhost:5000/api/invoice/send/${data.orderId}`,
+`${process.env.NEXT_PUBLIC_API_URL}/api/invoice/send/${data.orderId}`,
 
 {
 method:"POST"

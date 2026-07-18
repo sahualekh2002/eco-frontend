@@ -35,7 +35,7 @@ export default function AddBannerPage() {
     formData.append("image", image);
 
     try {
-      const res = await fetch("http://localhost:5000/api/banners", {
+      const res = await fetch("http://`${process.env.NEXT_PUBLIC_API_URL}/api/banners", {
         method: "POST",
         body: formData,
       });

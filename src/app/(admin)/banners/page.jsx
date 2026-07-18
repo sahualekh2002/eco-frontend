@@ -13,7 +13,7 @@ export default function BannerPage() {
 
   const fetchBanners = async () => {
     try {
-      const res = await fetch("http://localhost:5000/api/banners");
+      const res = await fetch("http://`${process.env.NEXT_PUBLIC_API_URL}/api/banners");
 
       const data = await res.json();
 
@@ -33,7 +33,7 @@ export default function BannerPage() {
 
     try {
       const res = await fetch(
-        `http://localhost:5000/api/banners/${id}`,
+        `${process.env.NEXT_PUBLIC_API_URL}/api/banners/${id}`,
         {
           method: "DELETE",
         }
@@ -91,7 +91,7 @@ export default function BannerPage() {
 
                       <td>
                         <img
-                          src={`http://localhost:5000/uploads/${banner.image}`}
+                          src={`${process.env.NEXT_PUBLIC_API_URL}/uploads/${banner.image}`}
                           alt={banner.title}
                           className="img-thumbnail"
                           style={{

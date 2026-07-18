@@ -36,7 +36,7 @@ const fetchProducts=async()=>{
 
 
 const res=await fetch(
-"http://localhost:5000/api/products",
+"http://`${process.env.NEXT_PUBLIC_API_URL}/api/products",
 {
 headers:{
 Authorization:`Bearer ${token}`
@@ -63,7 +63,7 @@ const fetchCategories=async()=>{
 
 const res=await fetch(
 
-"http://localhost:5000/api/categories",
+"http://`${process.env.NEXT_PUBLIC_API_URL}/api/categories",
 
 {
 headers:{
@@ -99,7 +99,7 @@ e.preventDefault();
 
 await fetch(
 
-"http://localhost:5000/api/products",
+"http://`${process.env.NEXT_PUBLIC_API_URL}/api/products",
 
 {
 
@@ -173,7 +173,7 @@ return;
 
 await fetch(
 
-`http://localhost:5000/api/products/${id}`,
+`${process.env.NEXT_PUBLIC_API_URL}/api/products/${id}`,
 
 {
 
@@ -231,7 +231,7 @@ e.preventDefault();
 
 await fetch(
 
-`http://localhost:5000/api/products/${editId}`,
+`${process.env.NEXT_PUBLIC_API_URL}/api/products/${editId}`,
 
 {
 

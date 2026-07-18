@@ -30,7 +30,7 @@ try{
 
 
 const res=await fetch(
-"http://localhost:5000/api/products"
+"http://`${process.env.NEXT_PUBLIC_API_URL}/api/products"
 );
 
 
@@ -128,7 +128,7 @@ product.image
 
 ?
 
-`http://localhost:5000/uploads/${product.image}`
+`${process.env.NEXT_PUBLIC_API_URL}/uploads/${product.image}`
 
 :
 
